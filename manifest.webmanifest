@@ -1,0 +1,30 @@
+{
+  "name": "巷口花店",
+  "short_name": "巷口花店",
+  "description": "轉個彎，剛好有一束花在等你。台北巷弄裡的六坪花店，花束、故事與營業資訊。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#12100D",
+  "theme_color": "#12100D",
+  "categories": ["lifestyle", "shopping"],
+  "icons": [
+    {
+      "src": "icons/icon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ]
+}
