@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#12100D" />
+<title>巷口花店</title>
+
+<!-- 加到主畫面：App 圖示與全螢幕開啟 -->
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/webp" href="icons/icon-192.webp" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="巷口花店" />
+<meta name="application-name" content="巷口花店" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone">
+    <div class="views" id="views">
+
+      <!-- ============ HOME ============ -->
+      <section class="view active" id="view-home">
+        <div class="hero">
+          <img src="images/shop.webp" alt="巷口花店的木門與門口一桶桶花" />
+          <div class="hero-top">
+            <div class="brand-mark">Alley Corner</div>
+            <div class="icon-btn" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                <path d="M12 20s-7-4.35-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.65 12 20 12 20z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hero-text">
+            <div class="eyebrow">Since 2021 · 台北</div>
+            <h1>巷口花店</h1>
+            <p>轉個彎，剛好有一束花在等你。</p>
+          </div>
+        </div>
+
+        <div class="status-row">
+          <div class="status-pill"><i class="dot"></i>現在營業中 · 至 21:00</div>
+          <div class="rating-pill"><span>4.8</span> ★ · 96 則</div>
+        </div>
+
+        <div class="quick">
+          <div class="qcard">
+            <div class="k">今日花材</div>
+            <div class="v">白桔梗<br />與尤加利</div>
+            <div class="n">清晨五點從花市帶回</div>
+          </div>
+          <div class="qcard">
+            <div class="k">本週推薦</div>
+            <div class="v">一週一色</div>
+            <div class="n">這週是乾燥玫瑰</div>
+          </div>
+        </div>
+
+        <div class="pick">
+          <div class="k">店長推薦</div>
+          <h3>日常小花束</h3>
+          <p>三到四種當季花材，牛皮紙簡單一包，綁上麻繩就帶走。放在餐桌、書桌或送給剛下班的自己，都剛好。</p>
+          <div class="price">NT$ 380</div>
+        </div>
+
+        <div class="section">
+          <h2>巷子裡的花攤</h2>
+          <p class="sub">一桶一桶的花，沿著牆邊排開</p>
+          <div class="story-copy" style="padding:0;">
+            <p>早上我們把花從水桶裡撈出來，剪掉一截莖、換上乾淨的水。經過的人會停下來問「今天什麼好看？」，我們就指一指當天最精神的那一桶。</p>
+          </div>
+        </div>
+
+        <div class="footer-note">巷口花店 · 台北市大安區文昌街 21 巷 5 號</div>
+      </section>
+
+      <!-- ============ BOUQUETS ============ -->
+      <section class="view" id="view-menu">
+        <div class="section" style="padding-top:calc(34px + env(safe-area-inset-top));">
+          <h2>花束</h2>
+          <p class="sub">花材依當季調整，價格以現場為主</p>
+        </div>
+
+        <div class="section" style="padding-top:8px;">
+          <div class="menu-block">
+            <h3>日常花束</h3>
+            <p class="mb-sub">Everyday · 當季混搭，牛皮紙包裝</p>
+            <div class="item">
+              <div class="txt">
+                <div class="name">日常小花束 <span class="tag">推薦</span></div>
+                <div class="desc">三到四種當季花材，適合餐桌與書桌</div>
+              </div>
+              <div class="price">380</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">一週一色</div>
+                <div class="desc">整束同色系，每週換一種主色</div>
+              </div>
+              <div class="price">580</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">單枝花</div>
+                <div class="desc">桔梗・玫瑰・鬱金香，任選</div>
+              </div>
+              <div class="price">90</div>
+            </div>
+          </div>
+
+          <div class="menu-block">
+            <h3>節慶與送禮</h3>
+            <p class="mb-sub">Gift · 附手寫小卡，可指定色系</p>
+            <div class="item">
+              <div class="txt">
+                <div class="name">經典混搭花束 <span class="tag">招牌</span></div>
+                <div class="desc">玫瑰、桔梗與尤加利，送禮最安全的那束</div>
+              </div>
+              <div class="price">1,280</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">生日花束</div>
+                <div class="desc">依壽星個性配色，提前一天預訂</div>
+              </div>
+              <div class="price">1,080</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">開幕花禮</div>
+                <div class="desc">含木質立牌與緞帶，可代寫祝賀詞</div>
+              </div>
+              <div class="price">1,880</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">情人節限定</div>
+                <div class="desc">2/14 前一週開放預訂，數量有限</div>
+              </div>
+              <div class="price">1,680</div>
+            </div>
+          </div>
+
+          <div class="menu-block">
+            <h3>乾燥與永生花</h3>
+            <p class="mb-sub">Dried &amp; Preserved · 可放一年以上</p>
+            <div class="item">
+              <div class="txt">
+                <div class="name">乾燥小花束</div>
+                <div class="desc">兔尾草、星辰與尤加利，不用換水</div>
+              </div>
+              <div class="price">450</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">永生花玻璃鐘罩</div>
+                <div class="desc">玫瑰一朵，附木座，適合放窗邊</div>
+              </div>
+              <div class="price">980</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">桌花小盆 <span class="tag">限量</span></div>
+                <div class="desc">當季盆花，每週只有六盆</div>
+              </div>
+              <div class="price">520</div>
+            </div>
+          </div>
+
+          <div class="menu-block">
+            <h3>加購小物</h3>
+            <p class="mb-sub">Add on</p>
+            <div class="item">
+              <div class="txt">
+                <div class="name">手寫小卡</div>
+                <div class="desc">現場寫，字不好看也可以慢慢來</div>
+              </div>
+              <div class="price">30</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">玻璃花瓶</div>
+                <div class="desc">直筒與圓肚兩款，附一小包保鮮劑</div>
+              </div>
+              <div class="price">260</div>
+            </div>
+            <div class="item">
+              <div class="txt">
+                <div class="name">花束快遞</div>
+                <div class="desc">台北市區當日送達，三公里內免運</div>
+              </div>
+              <div class="price">150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note">花束皆為當日現綁，照片只作參考，實際花材依當天花市狀況調整。預訂請提前一天，母親節與情人節建議提前一週。</div>
+        <div class="footer-note">自備容器折 20 元 · 每週一公休</div>
+      </section>
+
+      <!-- ============ STORY ============ -->
+      <section class="view" id="view-story">
+        <div class="section" style="padding-top:calc(34px + env(safe-area-inset-top));">
+          <h2>巷子裡的花</h2>
+          <p class="sub">A small shop, a slow morning</p>
+        </div>
+
+        <div class="story-img">
+          <img src="images/bouquet.webp" alt="木桌上的一束牛皮紙包裝花束與花剪" />
+        </div>
+
+        <div class="story-copy">
+          <p>2021 年春天，我們接下這個原本是<strong>修鞋店</strong>的小店面。房東說這裡早上很熱鬧、下午很安靜，問我們賣花好嗎？我們說，就是想要一個每天都有新鮮事的地方。</p>
+          <p>沒有冷藏庫，只有兩台舊冷氣和門口那幾個鐵桶。每天清晨五點去花市，<strong>看到什麼漂亮就帶什麼回來</strong>，所以架上永遠沒有固定的樣子。</p>
+          <p>我們相信花不用很貴才好看：一枝桔梗插在牛奶瓶裡，也可以好好看一個禮拜。你來的時候，我們會告訴你哪幾桶最耐放、要怎麼剪、水多久換一次。</p>
+        </div>
+
+        <div class="values">
+          <div class="value">
+            <div class="big">6</div>
+            <div class="cap">坪的<br />空間</div>
+          </div>
+          <div class="value">
+            <div class="big">5</div>
+            <div class="cap">點去<br />花市</div>
+          </div>
+          <div class="value">
+            <div class="big">7</div>
+            <div class="cap">天換<br />一次水</div>
+          </div>
+        </div>
+
+        <div class="quote">「花不是節日才需要的，<br />它是日子裡的一點亮。」</div>
+
+        <div class="section">
+          <h2>綁花的人</h2>
+          <p class="sub">兩個人的小店，輪流去花市與顧店</p>
+          <div class="story-copy" style="padding:0;">
+            <p><strong>阿寧</strong>｜選花與綁花。原本做平面設計，2019 年開始週末在花店打工。<br /><strong>小葉</strong>｜乾燥花與盆花。喜歡把看起來快不行的花救回來。<br /><strong>豆子</strong>｜店狗。負責躺在陽光最好的那塊地板上，請勿餵食。</p>
+          </div>
+        </div>
+
+        <div class="footer-note">如果你只是路過，也很歡迎進來聞一下今天的花。</div>
+      </section>
+
+      <!-- ============ VISIT ============ -->
+      <section class="view" id="view-visit">
+        <div class="section" style="padding-top:calc(34px + env(safe-area-inset-top));">
+          <h2>來逛逛</h2>
+          <p class="sub">捷運大安站 3 號出口，步行 5 分鐘</p>
+        </div>
+
+        <div class="map" role="img" aria-label="巷口花店位置示意圖">
+          <div class="pin">
+            <div class="ball">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9" r="2.4"/>
+                <path d="M12 6.6c1.6-2.2 4.8-1.4 4.8 1.4 0 2.4-2.6 4-4.8 6-2.2-2-4.8-3.6-4.8-6 0-2.8 3.2-3.6 4.8-1.4z"/>
+                <path d="M12 14v7"/>
+              </svg>
+            </div>
+            <div class="label">巷口花店</div>
+          </div>
+        </div>
+
+        <div class="info-list">
+          <div class="info">
+            <div class="ic">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/>
+              </svg>
+            </div>
+            <div>
+              <div class="lb">地址</div>
+              <div class="va">台北市大安區文昌街 21 巷 5 號
+                <small>巷口第二間，綠色鐵門旁</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="info">
+            <div class="ic">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="lb">營業時間</div>
+              <div class="va">週二 – 週日 10:00 – 21:00
+                <small>週一公休 · 花束售完會提早打烊</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="info">
+            <div class="ic">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16.9v2.4a1.7 1.7 0 0 1-1.9 1.7A17 17 0 0 1 3 5.9 1.7 1.7 0 0 1 4.7 4h2.4a1.7 1.7 0 0 1 1.7 1.4c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8L8 10.6a14 14 0 0 0 5.4 5.4l.9-.9a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.6z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="lb">電話</div>
+              <div class="va">02 2700 5678
+                <small>預訂花束請提前一天來電</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="https://maps.google.com/?q=台北市大安區文昌街21巷5號" target="_blank" rel="noopener">開啟地圖導航</a>
+          <a class="btn ghost" href="tel:0227005678">打電話</a>
+        </div>
+
+        <div class="footer-note">可刷卡 · 寵物可落地（需牽繩）· 巷子窄，機車請停巷口</div>
+      </section>
+
+    </div>
+
+    <nav class="tabbar" role="tablist">
+      <button class="tab active" data-view="home" aria-label="首頁">
+        <svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+        <span class="lb">首頁</span>
+      </button>
+      <button class="tab" data-view="menu" aria-label="花束">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="2.2"/><path d="M12 6.8c1.4-2 4.4-1.3 4.4 1.2 0 2.2-2.4 3.7-4.4 5.5-2-1.8-4.4-3.3-4.4-5.5 0-2.5 3-3.2 4.4-1.2z"/><path d="M12 13.5V21"/><path d="M12 17.5c-1.8 0-3-1-3.4-2.4"/></svg>
+        <span class="lb">花束</span>
+      </button>
+      <button class="tab" data-view="story" aria-label="故事">
+        <svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>
+        <span class="lb">故事</span>
+      </button>
+      <button class="tab" data-view="visit" aria-label="造訪">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11.2A7 7 0 0 1 19 9.8C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+        <span class="lb">造訪</span>
+      </button>
+    </nav>
+  </div>
+
+      <script src="app.js"></script>
+</body>
+</html>
